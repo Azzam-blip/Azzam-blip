@@ -17,7 +17,3 @@
 
 ![https://www.instagram.com/](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![https://www.threads.com/](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=Threads&logoColor=white)
 
-
-##### My Github Stats
-
-![Azzam's GitHub stats](https://github-readme-stats.vercel.app/api?username=Azzam-blip&show_icons=true&theme=radical)
